@@ -1,0 +1,40 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Publish output
+publish/
+wwwroot/lib/
+
+# Entity Framework
+Migrations/*.Designer.cs
+
+# Secrets
+appsettings.Development.json
+secrets.json
+
+# Node (if ever added)
+node_modules/
+
+# Test results
+TestResults/
